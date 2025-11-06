@@ -1,0 +1,533 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AnonymsLamda\\RiceStoreManagement.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\exceptions\\appexception .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\exceptions\\appexception .cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E332FD6-127A-4AEB-9715-BACC394118FB}|RiceStoreManagement.BlazorUI\\RiceStoreManagement.BlazorUI.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.blazorui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E332FD6-127A-4AEB-9715-BACC394118FB}|RiceStoreManagement.BlazorUI\\RiceStoreManagement.BlazorUI.csproj|solutionrelative:ricestoremanagement.blazorui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\migrations\\20251106094623_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\migrations\\20251106094623_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\mappings\\projectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\mappings\\projectionextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\mappings\\base\\automapperregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\mappings\\base\\automapperregistrar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\mappings\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\mappings\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\mappings\\profiles\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\mappings\\profiles\\productmappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\mappings\\profiles\\categorymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\mappings\\profiles\\categorymappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\mappings\\base\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\mappings\\base\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\mappings\\base\\mappingdiagnosticreporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\mappings\\base\\mappingdiagnosticreporter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\dtos\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\dtos\\orderdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\dtos\\orderdetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\dtos\\orderdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\ricestoremanagement.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\ricestoremanagement.api.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|e:\\anonymslamda\\ricestoremanagement.api\\ricestoremanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E9EC7EEB-459C-46D5-87E3-9E33439B2833}|RiceStoreManagement.API\\RiceStoreManagement.API.csproj|solutionrelative:ricestoremanagement.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Data\\DbInitializer.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwAwAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T10:08:20.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppException .cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Exceptions\\AppException .cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Exceptions\\AppException .cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Exceptions\\AppException .cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Exceptions\\AppException .cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:00:39.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswBIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T16:44:27.064Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:35:38.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Program.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Program.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABoAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:27:47.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.BlazorUI\\Program.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.BlazorUI\\Program.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.BlazorUI\\Program.cs",
+              "RelativeToolTip": "RiceStoreManagement.BlazorUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T04:54:51.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Product.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Models\\Product.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Product.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Models\\Product.cs",
+              "ViewState": "AgIAAIkAAAAAAAAAAAAqwA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:07:54.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\appsettings.json",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\appsettings.json",
+              "RelativeToolTip": "RiceStoreManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T16:52:28.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251106094623_InitialCreate.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Migrations\\20251106094623_InitialCreate.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Migrations\\20251106094623_InitialCreate.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Migrations\\20251106094623_InitialCreate.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Migrations\\20251106094623_InitialCreate.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAuwD0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:46:24.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:50:03.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AutoMapperRegistrar.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Base\\AutoMapperRegistrar.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Mappings\\Base\\AutoMapperRegistrar.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Base\\AutoMapperRegistrar.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Mappings\\Base\\AutoMapperRegistrar.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwCUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T09:24:37.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProjectionExtensions.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\ProjectionExtensions.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Mappings\\ProjectionExtensions.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\ProjectionExtensions.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Mappings\\ProjectionExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:25:55.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MappingExtensions.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\MappingExtensions.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Mappings\\MappingExtensions.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\MappingExtensions.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Mappings\\MappingExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:10:57.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductMappingProfile.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Profiles\\ProductMappingProfile.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Mappings\\Profiles\\ProductMappingProfile.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Profiles\\ProductMappingProfile.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Mappings\\Profiles\\ProductMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAswAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:07:32.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CategoryMappingProfile.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Profiles\\CategoryMappingProfile.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Mappings\\Profiles\\CategoryMappingProfile.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Profiles\\CategoryMappingProfile.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Mappings\\Profiles\\CategoryMappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:10:03.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Base\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Mappings\\Base\\MappingProfile.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Base\\MappingProfile.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Mappings\\Base\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T11:17:54.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MappingDiagnosticReporter.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Base\\MappingDiagnosticReporter.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Mappings\\Base\\MappingDiagnosticReporter.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Mappings\\Base\\MappingDiagnosticReporter.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Mappings\\Base\\MappingDiagnosticReporter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T08:04:35.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Category.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Models\\Category.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Category.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Models\\Category.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T09:27:36.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Models\\Customer.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Customer.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:35:55.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryDto.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\CategoryDto.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\DTOs\\CategoryDto.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\CategoryDto.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\DTOs\\CategoryDto.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAAEIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:41:55.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderDetailDto.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\OrderDetailDto.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\DTOs\\OrderDetailDto.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\OrderDetailDto.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\DTOs\\OrderDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:42:53.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderDto.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\OrderDto.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\DTOs\\OrderDto.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\OrderDto.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\DTOs\\OrderDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:43:24.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\DTOs\\ProductDto.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAwwCIAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:40:48.511Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\DTOs\\CustomerDto.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\DTOs\\CustomerDto.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\DTOs\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T06:42:28.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Models\\OrderDetail.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:37:15.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Order.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Models\\Order.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\Order.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T17:36:40.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Models\\BaseEntity.cs",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "RiceStoreManagement.API\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAA0wEoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T07:55:17.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "RiceStoreManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAQAAAAAAAAAAABRwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T18:22:32.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "RiceStoreManagement.API",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\RiceStoreManagement.API.csproj",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\RiceStoreManagement.API.csproj",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\RiceStoreManagement.API.csproj",
+              "RelativeToolTip": "RiceStoreManagement.API\\RiceStoreManagement.API.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T18:22:29.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "RiceStoreManagement.API\\appsettings.Development.json",
+              "ToolTip": "E:\\AnonymsLamda\\RiceStoreManagement.API\\RiceStoreManagement.API\\appsettings.Development.json",
+              "RelativeToolTip": "RiceStoreManagement.API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T18:06:42.217Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
